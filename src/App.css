@@ -1,0 +1,183 @@
+/* Mobile-first layout */
+
+/* app.tsx */
+.app{
+  background-color: rgba(0,0,0,0.8); /* light green background */
+  color: #333;
+  padding: 1rem;
+  min-height: 100vh;
+  font-family: 'Segoe UI', sans-serif;
+  display: flex;
+  align-items: center;
+  text-align: center;
+}
+
+/* article page */
+.article-page {
+  background-color: rgba(0,0,0,0.8); /* light green background */
+  color: #333;
+  padding: 1rem;
+  min-height: 100vh;
+  font-family: 'Segoe UI', sans-serif;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  color: white
+}
+
+/* Article Page */
+.article-title {
+  font-size: 1.8rem;
+  margin-bottom: 1rem;
+  color: lightgreen;
+}
+
+/* General button style */
+.click-button {
+  background-color: #8489c7; /* soft green */
+  color: #fff;
+  padding: 1em;
+  border: none;
+  border-radius: 10px;
+  font-size: 1rem;
+  font-weight: 600;
+  width: 100%;
+  max-width: 300px;
+  margin-bottom: 1rem;
+  cursor: pointer;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  transition: background-color 0.3s;
+}
+
+.click-button:hover {
+  background-color: #6bbf6b;
+}
+
+/* For grouping buttons */
+.button-group {
+  width: 100%;
+  max-width: 320px;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.article-image {
+  width: 100%;
+  max-width: 320px;
+  border: 4px solid #cbe3cb;
+  border-radius: 12px;
+  margin-bottom: 0.5rem;
+}
+
+.article-caption {
+  font-style: italic;
+  color: #666;
+  margin-bottom: 1rem;
+}
+
+.article-description {
+  font-size: 1rem;
+  margin-bottom: 1rem;
+}
+
+.article-list {
+  text-align: left;
+  padding-left: 1.5rem;
+  list-style-type: disc;
+}
+
+.article-list li {
+  margin-bottom: 0.5rem;
+}
+
+/* Responsive text sizes */
+@media (max-width: 480px) {
+  .click-button {
+    font-size: 0.95rem;
+    padding: 0.9em;
+  }
+
+  .article-title {
+    font-size: 1.5rem;
+  }
+}
+
+.section-title {
+  font-size: 1.5rem;
+  margin-bottom: 1.5rem;
+  color: lightgreen;
+  flex-direction: column;
+}
+
+.card-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  width: 100%;
+  max-width: 340px;
+}
+
+.image-button {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-decoration: none;
+  background: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  transition: transform 0.2s;
+}
+
+.image-button:hover {
+  transform: scale(1.02);
+}
+
+.image-button img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.image-button span {
+  padding: 0.75rem;
+  font-size: 1.1rem;
+  font-weight: bold;
+  color: #2f6137;
+  background-color: #eaf7e5;
+  width: 100%;
+  text-align: center;
+}
+
+body {
+  margin: 0;
+  font-family: sans-serif;
+  background-image: url('/src/assets/cover-bg.png');
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-attachment: fixed; /* <- This makes it stay fixed when scrolling */
+  background-position: center;
+}
+
+
+/* 
+  
+.back-button {
+  align-self: flex-start;
+  background: none;
+  border: none;
+  font-size: 1rem;
+  color: #4a7c4a;
+  font-weight: 600;
+  margin-bottom: 1rem;
+  cursor: pointer;
+}
+
+.back-button:hover {
+  color: #3a6a3a;
+}
+
+  
+*/
